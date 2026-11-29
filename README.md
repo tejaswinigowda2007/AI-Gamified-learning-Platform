@@ -42,6 +42,6 @@ The platform aims to transform traditional learning into an engaging experience 
 To be finalized based on the project implementation.
 
 ## Team Information
-- Team Name: [Enter your team name]
-- Team Members: [Enter member names]
+- Team Name: INNOVEX
+- Team Members: Simran, Tejaswini MH, Shreya HS, Inchara D
 - Project Guide: [Enter guide name]
