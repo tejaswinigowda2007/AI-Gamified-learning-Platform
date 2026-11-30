@@ -19,7 +19,7 @@ Traditional learning methods may not provide personalised guidance or sufficient
 
 1. **Daily Learning Missions:** Daily tasks that encourage consistent learning.
 2. **AI-Generated Animated Explanations:** Explain educational concepts through animations.
-3. **Educational Games:** Make learning more interactive.
+3. **MULTI LANGUAGES:** Make learning more interactive.
 4. **Quizzes:** Test students' knowledge and understanding.
 5. **Previous Examination Papers:** Provide access to previous exam papers.
 6. **AI Conversational Tutor:** Offer learning assistance through an AI tutor.
@@ -42,6 +42,6 @@ The platform aims to transform traditional learning into an engaging experience 
 To be finalized based on the project implementation.
 
 ## Team Information
-- Team Name: INNOVEX
+- Team Name: INNOVEXA
 - Team Members: Simran, Tejaswini MH, Shreya HS, Inchara D
-- Project Guide: [Enter guide name]
+- Project Guide: Mr.Ajmal
